@@ -16,7 +16,7 @@ Algorithm).
 
 فایل `.exe` آماده از آخرین نسخهٔ منتشرشده:  
 [🔽 دانلود
-Search Algorithms Solver.exe](https://github.com/alireza-ghavami/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
+Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
 
 ## ✨ امکانات
 
@@ -31,7 +31,7 @@ Search Algorithms Solver.exe](https://github.com/alireza-ghavami/search-algorith
 
 1.  **دریافت مخزن**:
 
-        git clone https://github.com/alireza-ghavami/search-algorithms-solver.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver.git
         cd search-algorithms-solver
 
 2.  **اجرای اسکریپت** (نیاز به پایتون ۳.۷ یا بالاتر):

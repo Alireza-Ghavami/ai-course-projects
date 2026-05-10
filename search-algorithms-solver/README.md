@@ -14,7 +14,7 @@ Fully bilingual (English & Persian) — **zero external dependencies**.
 
 Ready‑to‑run `.exe` from the latest release:  
 [🔽 Download
-Search Algorithms Solver.exe](https://github.com/alireza-ghavami/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
+Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
 
 ## ✨ Features
 
@@ -29,7 +29,7 @@ Search Algorithms Solver.exe](https://github.com/alireza-ghavami/search-algorith
 
 1.  **Clone the repository**:
 
-        git clone https://github.com/alireza-ghavami/search-algorithms-solver.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver.git
         cd search-algorithms-solver
 
 2.  **Run the script** (Python 3.7+ required):

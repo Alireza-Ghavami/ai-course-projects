@@ -25,10 +25,10 @@
 
 | برنامه         | لینک گیت‌هاب                                                                |
 |----------------|----------------------------------------------------------------------------|
-| جست‌وجو در گراف | [graph-search](https://github.com/alireza-ghavami/search-algorithms-solver)             |
-| مکانیابی ربات  | [robot-localization](https://github.com/alireza-ghavami/robot-localization-simulator)   |
-| N-Queens       | [nqueens](https://github.com/alireza-ghavami/n-queens-visualizer)                       |
-| پازل ۸         | [8puzzle](https://github.com/alireza-ghavami/eight-puzzle-solver)                       |
+| جست‌وجو در گراف | [graph-search](https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver)             |
+| مکانیابی ربات  | [robot-localization](https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator)   |
+| N-Queens       | [nqueens](https://github.com/alireza-ghavami/ai-course-projects/n-queens-visualizer)                       |
+| پازل ۸         | [8puzzle](https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver)                       |
 
 ## 🚀 نحوهٔ اجرا
 

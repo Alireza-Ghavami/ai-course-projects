@@ -14,7 +14,7 @@ UI (English & Persian) — **zero external dependencies**.
 
 Ready‑to‑run `.exe` from the latest release:  
 [🔽 Download
-Robot Localization Simulator.exe](https://github.com/alireza-ghavami/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
+Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
 
 ## ✨ Features
 
@@ -31,7 +31,7 @@ Robot Localization Simulator.exe](https://github.com/alireza-ghavami/robot-local
 
 1.  **Clone the repository**:
 
-        git clone https://github.com/alireza-ghavami/robot-localization-simulator.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator.git
         cd robot-localization-simulator
 
 2.  **Run the script** (Python 3.7+ required):
