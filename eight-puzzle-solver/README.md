@@ -14,7 +14,7 @@ Fully bilingual (English & Persian) — **zero external dependencies**.
 
 You can grab the ready‑to‑run `.exe` file from the latest release:  
 [🔽 Download
-Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
+Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight%20Puzzle%20Solver.exe)
 
 ## ✨ Features
 

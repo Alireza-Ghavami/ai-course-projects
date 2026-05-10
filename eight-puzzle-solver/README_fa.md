@@ -16,7 +16,7 @@
 فایل اجرایی `.exe` آماده را می‌توانید از آخرین نسخهٔ منتشرشده دریافت
 کنید:  
 [🔽 دانلود
-Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
+Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight%20Puzzle%20Solver.exe)
 
 ## ✨ امکانات
 

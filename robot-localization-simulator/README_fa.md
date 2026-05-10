@@ -16,7 +16,7 @@
 
 فایل `.exe` آماده از آخرین نسخهٔ منتشرشده:  
 [🔽 دانلود
-Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
+Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator/releases/latest/download/Robot%20Localization%20Simulator.exe)
 
 ## ✨ امکانات
 

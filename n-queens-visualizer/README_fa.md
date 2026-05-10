@@ -16,7 +16,7 @@ Annealing, Local Beam Search, Genetic Algorithm).
 
 فایل `.exe` آماده از آخرین نسخهٔ منتشرشده:  
 [🔽 دانلود
-N Queens Visualizer.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/n-queens-visualizer/releases/latest/download/N Queens Visualizer.exe)
+N Queens Visualizer.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/n-queens-visualizer/releases/latest/download/N%20Queens%20Visualizer.exe)
 
 ## ✨ امکانات
 

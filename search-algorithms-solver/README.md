@@ -14,7 +14,7 @@ Fully bilingual (English & Persian) — **zero external dependencies**.
 
 Ready‑to‑run `.exe` from the latest release:  
 [🔽 Download
-Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
+Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/search-algorithms-solver/releases/latest/download/Search%20Algorithms%20Solver.exe)
 
 ## ✨ Features
 

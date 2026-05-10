@@ -14,7 +14,7 @@ UI (English & Persian) — **zero external dependencies**.
 
 Ready‑to‑run `.exe` from the latest release:  
 [🔽 Download
-Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
+Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator/releases/latest/download/Robot%20Localization%20Simulator.exe)
 
 ## ✨ Features
 

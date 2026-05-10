@@ -16,7 +16,7 @@ Algorithm).
 
 فایل `.exe` آماده از آخرین نسخهٔ منتشرشده:  
 [🔽 دانلود
-Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/search-algorithms-solver/releases/latest/download/Search Algorithms Solver.exe)
+Search Algorithms Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/search-algorithms-solver/releases/latest/download/Search%20Algorithms%20Solver.exe)
 
 ## ✨ امکانات
 
