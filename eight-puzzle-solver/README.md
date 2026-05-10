@@ -14,7 +14,7 @@ Fully bilingual (English & Persian) — **zero external dependencies**.
 
 You can grab the ready‑to‑run `.exe` file from the latest release:  
 [🔽 Download
-Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
+Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
 
 ## ✨ Features
 
@@ -30,7 +30,7 @@ Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/e
 
 1.  **Clone the repository**:
 
-        git clone https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver.git
         cd eight-puzzle-solver
 
 2.  **Run the script** (Python 3.7+ required):

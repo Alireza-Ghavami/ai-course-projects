@@ -15,7 +15,7 @@ external dependencies**.
 
 Ready‑to‑run `.exe` from the latest release:  
 [🔽 Download
-N Queens Visualizer.exe](https://github.com/alireza-ghavami/ai-course-projects/n-queens-visualizer/releases/latest/download/N Queens Visualizer.exe)
+N Queens Visualizer.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/n-queens-visualizer/releases/latest/download/N Queens Visualizer.exe)
 
 ## ✨ Features
 
@@ -33,7 +33,7 @@ N Queens Visualizer.exe](https://github.com/alireza-ghavami/ai-course-projects/n
 
 1.  **Clone the repository**:
 
-        git clone https://github.com/alireza-ghavami/ai-course-projects/n-queens-visualizer.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/tree/main/n-queens-visualizer.git
         cd n-queens-visualizer
 
 2.  **Run the script** (Python 3.7+ required):

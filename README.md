@@ -23,10 +23,10 @@ the Python standard library** — zero external dependencies.
 
 | Application        | GitHub Link                                                                             |
 |--------------------|-----------------------------------------------------------------------------------------|
-| Graph Search       | [graph-search](https://github.com/alireza-ghavami/ai-course-projects/search-algorithms-solver)             |
-| Robot Localization | [robot-localization](https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator)   |
-| N-Queens           | [nqueens](https://github.com/alireza-ghavami/ai-course-projects/n-queens-visualizer)                       |
-| 8-Puzzle           | [8puzzle](https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver)                       |
+| Graph Search       | [graph-search](https://github.com/alireza-ghavami/ai-course-projects/tree/main/search-algorithms-solver)             |
+| Robot Localization | [robot-localization](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator)   |
+| N-Queens           | [nqueens](https://github.com/alireza-ghavami/ai-course-projects/tree/main/n-queens-visualizer)                       |
+| 8-Puzzle           | [8puzzle](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver)                       |
 
 ## 🚀 How to Run
 

@@ -16,7 +16,7 @@
 
 فایل `.exe` آماده از آخرین نسخهٔ منتشرشده:  
 [🔽 دانلود
-Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
+Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator/releases/latest/download/Robot Localization Simulator.exe)
 
 ## ✨ امکانات
 
@@ -33,7 +33,7 @@ Robot Localization Simulator.exe](https://github.com/alireza-ghavami/ai-course-p
 
 1.  **دریافت مخزن**:
 
-        git clone https://github.com/alireza-ghavami/ai-course-projects/robot-localization-simulator.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/tree/main/robot-localization-simulator.git
         cd robot-localization-simulator
 
 2.  **اجرای اسکریپت** (نیاز به پایتون ۳.۷ یا بالاتر):

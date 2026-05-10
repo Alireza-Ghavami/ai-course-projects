@@ -16,7 +16,7 @@
 فایل اجرایی `.exe` آماده را می‌توانید از آخرین نسخهٔ منتشرشده دریافت
 کنید:  
 [🔽 دانلود
-Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
+Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver/releases/latest/download/Eight Puzzle Solver.exe)
 
 ## ✨ امکانات
 
@@ -32,7 +32,7 @@ Eight Puzzle Solver.exe](https://github.com/alireza-ghavami/ai-course-projects/e
 
 1.  **دریافت مخزن**:
 
-        git clone https://github.com/alireza-ghavami/ai-course-projects/eight-puzzle-solver.git
+        git clone https://github.com/alireza-ghavami/ai-course-projects/tree/main/eight-puzzle-solver.git
         cd eight-puzzle-solver
 
 2.  **اجرای اسکریپت** (نیاز به پایتون ۳.۷ یا بالاتر):
