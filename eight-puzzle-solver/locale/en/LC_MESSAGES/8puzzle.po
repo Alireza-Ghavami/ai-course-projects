@@ -1,0 +1,151 @@
+# English translations for 8-puzzle solver
+msgid ""
+msgstr ""
+"Project-Id-Version: 8puzzle 1.0\n"
+"POT-Creation-Date: 2026-05-08 00:00+0000\n"
+"PO-Revision-Date: 2026-05-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "8-Puzzle Solver & Game - Ghavami"
+msgstr "8-Puzzle Solver & Game - Ghavami"
+
+msgid "About"
+msgstr "About"
+
+msgid "New Random"
+msgstr "New Random"
+
+msgid "Custom..."
+msgstr "Custom..."
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Solve (AI)"
+msgstr "Solve (AI)"
+
+msgid "⏹ Stop AI"
+msgstr "⏹ Stop AI"
+
+msgid "Congratulations!"
+msgstr "Congratulations!"
+
+msgid "You solved the puzzle!\nTotal moves: {}\n(You: {}, AI: {})"
+msgstr "You solved the puzzle!\nTotal moves: {}\n(You: {}, AI: {})"
+
+msgid "Solved! 🎉"
+msgstr "Solved! 🎉"
+
+msgid "New random puzzle. Good luck!"
+msgstr "New random puzzle. Good luck!"
+
+msgid "Custom puzzle loaded."
+msgstr "Custom puzzle loaded."
+
+msgid "Puzzle reset."
+msgstr "Puzzle reset."
+
+msgid "Solving with A* ..."
+msgstr "Solving with A* ..."
+
+msgid "Already solved."
+msgstr "Already solved."
+
+msgid "Solution found! ({} moves) Animating..."
+msgstr "Solution found! ({} moves) Animating..."
+
+msgid "AI solved it! ✓"
+msgstr "AI solved it! ✓"
+
+msgid "AI stopped. Puzzle restored."
+msgstr "AI stopped. Puzzle restored."
+
+msgid "Custom Puzzle"
+msgstr "Custom Puzzle"
+
+msgid "Enter 9 digits (0 = blank) e.g., 123456780:\n(Use 0-8, each exactly once)"
+msgstr "Enter 9 digits (0 = blank) e.g., 123456780:\n(Use 0-8, each exactly once)"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Invalid Input"
+msgstr "Invalid Input"
+
+msgid "Please enter exactly 9 digits (0-8)."
+msgstr "Please enter exactly 9 digits (0-8)."
+
+msgid "Invalid Puzzle"
+msgstr "Invalid Puzzle"
+
+msgid "Each digit 0-8 must appear exactly once."
+msgstr "Each digit 0-8 must appear exactly once."
+
+msgid "Unsolvable"
+msgstr "Unsolvable"
+
+msgid "This puzzle configuration is not solvable.\nTry a different one."
+msgstr "This puzzle configuration is not solvable.\nTry a different one."
+
+msgid "Current puzzle is unsolvable!"
+msgstr "Current puzzle is unsolvable!"
+
+msgid "Already Solved"
+msgstr "Already Solved"
+
+msgid "Puzzle is already in goal state."
+msgstr "Puzzle is already in goal state."
+
+msgid "Made with "
+msgstr "Made with "
+
+msgid " by Alireza Ghavami"
+msgstr " by Alireza Ghavami"
+
+msgid "About This Application"
+msgstr "About This Application"
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr "Developer: Alireza Ghavami\n"
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr "University: Shamsipour National Skills College\n"
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+
+msgid "Course: Artificial Intelligence\n"
+msgstr "Course: Artificial Intelligence\n"
+
+msgid "This application solves the 8-Puzzle game\n"
+msgstr "This application solves the 8-Puzzle game\n"
+
+msgid "using the A* algorithm with Manhattan heuristic.\n"
+msgstr "using the A* algorithm with Manhattan heuristic.\n"
+
+msgid "For more projects, visit the GitHub repository."
+msgstr "For more projects, visit the GitHub repository."
+
+msgid "Open GitHub Repository"
+msgstr "Open GitHub Repository"
+
+msgid "License:"
+msgstr "License:"
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Your moves: {}"
+msgstr "Your moves: {}"
+
+msgid "AI moves: {}"
+msgstr "AI moves: {}"

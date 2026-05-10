@@ -1,0 +1,3 @@
+# No external dependencies required.
+# All imports (tkinter, threading, time, colorsys, random, math, heapq,
+# webbrowser, gettext, os, collections, typing) are standard library modules.

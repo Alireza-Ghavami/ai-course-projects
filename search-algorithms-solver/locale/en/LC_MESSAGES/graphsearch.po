@@ -1,0 +1,214 @@
+# English translations for graphsearch
+msgid ""
+msgstr ""
+"Project-Id-Version: graphsearch 1.0\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Graph Search Algorithms (with Metaheuristics) - Ghavami"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Result:"
+msgstr ""
+
+msgid "Edges (u v weight)"
+msgstr ""
+
+msgid "Heuristics (node value) [optional]"
+msgstr ""
+
+msgid "Start:"
+msgstr ""
+
+msgid "Goal:"
+msgstr ""
+
+msgid "SAP 1:"
+msgstr ""
+
+msgid "SAP 2:"
+msgstr ""
+
+msgid "Load & Draw"
+msgstr ""
+
+msgid "Clear Heuristics"
+msgstr ""
+
+msgid "Beam k:"
+msgstr ""
+
+msgid "GA Pop:"
+msgstr ""
+
+msgid "GA Gen:"
+msgstr ""
+
+msgid "Made with "
+msgstr ""
+
+msgid " By Alireza Ghavami"
+msgstr ""
+
+msgid "DFS: Stack-based, LIFO. Explores deep first.\nPath may not be shortest."
+msgstr ""
+
+msgid "BFS: Queue-based, FIFO. Guarantees shortest path (unweighted)."
+msgstr ""
+
+msgid "ID (Iterative Deepening): Depth-limited DFS; increases depth until goal found.\nMemory-efficient and complete."
+msgstr ""
+
+msgid "UCS: Priority queue by path cost g(n). Expands least cumulative cost.\nOptimal for any non‑negative edge weights."
+msgstr ""
+
+msgid "A*: f(n) = g(n) + h(n). Expands node with lowest estimated total cost.\nOptimal if h(n) is admissible & consistent."
+msgstr ""
+
+msgid "SAP (Shortest Ancestral Path): Finds LCA via bidirectional BFS;\npath cost = sum of edge weights between two nodes."
+msgstr ""
+
+msgid "Hill Climbing: Random restart + steepest-ascent on path shortening.\nStochastic, may get stuck in local optima."
+msgstr ""
+
+msgid "Simulated Annealing: Probabilistically accepts worse moves, cooling schedule.\nStochastic, can escape local optima."
+msgstr ""
+
+msgid "Beam Search: Keeps k best partial paths at each step.\nGreedy, not guaranteed optimal."
+msgstr ""
+
+msgid "Genetic Algorithm: Population of paths, crossover & mutation.\nStochastic, explores solution space."
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Graph is not fully connected."
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "The graph contains cycles (not a strict tree).\nDrawing may have overlapping edges, but algorithms will work."
+msgstr ""
+
+msgid "Graph loaded. Heuristics: "
+msgstr ""
+
+msgid "Graph loaded."
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "No graph loaded yet. Please load a graph first."
+msgstr ""
+
+msgid "Heuristics cleared."
+msgstr ""
+
+msgid "Please load a graph first."
+msgstr ""
+
+msgid "Enter start and goal nodes."
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Start or goal node not in graph."
+msgstr ""
+
+msgid "No path found."
+msgstr ""
+
+msgid "DFS Path: {}"
+msgstr ""
+
+msgid "BFS Path: {}"
+msgstr ""
+
+msgid "ID Path: {}"
+msgstr ""
+
+msgid "No path found (or depth limit reached)."
+msgstr ""
+
+msgid "UCS Path: {}\nTotal cost: {}"
+msgstr ""
+
+msgid "Heuristic Missing"
+msgstr ""
+
+msgid "No heuristic values provided. A* will behave like UCS (h=0)."
+msgstr ""
+
+msgid "A* Path: {}\nTotal cost: {}"
+msgstr ""
+
+msgid "Hill Climbing Path: {}\nCost: {}"
+msgstr ""
+
+msgid "Simulated Annealing Path: {}\nCost: {}"
+msgstr ""
+
+msgid "Beam Search (k={}) Path: {}\nCost: {}"
+msgstr ""
+
+msgid "Genetic Algorithm Path: {}\nCost: {}"
+msgstr ""
+
+msgid "Unknown algorithm."
+msgstr ""
+
+msgid "SAP Path: {}\nTotal cost: {}"
+msgstr ""
+
+msgid "One or both nodes not in graph."
+msgstr ""
+
+msgid "Enter two nodes for SAP."
+msgstr ""
+
+msgid "About This Application"
+msgstr ""
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr ""
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr ""
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr ""
+
+msgid "Course: Artificial Intelligence\n"
+msgstr ""
+
+msgid "This application solves graph path finding problems using\n"
+msgstr ""
+
+msgid "multiple deterministic and stochastic algorithms.\n"
+msgstr ""
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ""
+
+msgid "Open GitHub Repository"
+msgstr ""
+
+msgid "License:"
+msgstr ""
+
+msgid "Close"
+msgstr ""

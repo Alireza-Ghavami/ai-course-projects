@@ -1,0 +1,259 @@
+# English translations for robot_localization
+msgid ""
+msgstr ""
+"Project-Id-Version: robot_localization 1.0\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Robot Localization + All Algorithms"
+msgstr ""
+
+msgid "Map:"
+msgstr ""
+
+msgid "Empty Room"
+msgstr ""
+
+msgid "Classic Corridor"
+msgstr ""
+
+msgid "Office Layout"
+msgstr ""
+
+msgid "Simple Maze"
+msgstr ""
+
+msgid "Divided Room"
+msgstr ""
+
+msgid "C-shaped Maze"
+msgstr ""
+
+msgid "6x18 Corridor Map"
+msgstr ""
+
+msgid "Custom (edit)"
+msgstr ""
+
+msgid "✎ Edit Map"
+msgstr ""
+
+msgid "1) Move"
+msgstr ""
+
+msgid "2) Predict"
+msgstr ""
+
+msgid "3) Update"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "▶ Auto Cycle"
+msgstr ""
+
+msgid "📍 Set Destination"
+msgstr ""
+
+msgid "Algorithm:"
+msgstr ""
+
+msgid "Random"
+msgstr ""
+
+msgid "Biased Random"
+msgstr ""
+
+msgid "Greedy"
+msgstr ""
+
+msgid "Simulated Annealing"
+msgstr ""
+
+msgid "Local Beam"
+msgstr ""
+
+msgid "BFS"
+msgstr ""
+
+msgid "DFS"
+msgstr ""
+
+msgid "IDDFS"
+msgstr ""
+
+msgid "UCS"
+msgstr ""
+
+msgid "A*"
+msgstr ""
+
+msgid "Genetic Algorithm"
+msgstr ""
+
+msgid "Speed (ms):"
+msgstr ""
+
+msgid "GA Pop:"
+msgstr ""
+
+msgid "Mut Rate:"
+msgstr ""
+
+msgid "Max Gen:"
+msgstr ""
+
+msgid "Rows:"
+msgstr ""
+
+msgid "Cols:"
+msgstr ""
+
+msgid "Resize Grid"
+msgstr ""
+
+msgid "Clear All"
+msgstr ""
+
+msgid "✓ Use This Map"
+msgstr ""
+
+msgid "Matrix:"
+msgstr ""
+
+msgid "No grid"
+msgstr ""
+
+msgid "b⁰ = all free cells"
+msgstr ""
+
+msgid "Ready. Initial belief is all free cells."
+msgstr ""
+
+msgid "After move: ready for PREDICT"
+msgstr ""
+
+msgid "Move done. Now press PREDICT to predict belief."
+msgstr ""
+
+msgid "bₐ¹ = PREDICT(b⁰, Move) (red circles)"
+msgstr ""
+
+msgid "Belief after prediction. Now press Update."
+msgstr ""
+
+msgid "bₐ² = PREDICT(b¹, Move)"
+msgstr ""
+
+msgid "Prediction done. Press Update."
+msgstr ""
+
+msgid "b¹ = UPDATE(bₐ¹, {})"
+msgstr ""
+
+msgid "b² = UPDATE(bₐ², {})"
+msgstr ""
+
+msgid "New belief after sensor: {}"
+msgstr ""
+
+msgid "b = all free cells (empty belief reset)"
+msgstr ""
+
+msgid "Destination reached!"
+msgstr ""
+
+msgid "🏁 Destination reached! 🏁"
+msgstr ""
+
+msgid "Robot already at destination. Clear destination to move."
+msgstr ""
+
+msgid "Destination cleared. You can move."
+msgstr ""
+
+msgid "Destination already reached!"
+msgstr ""
+
+msgid "Robot is at destination. Clear destination to move."
+msgstr ""
+
+msgid "No path to destination!"
+msgstr ""
+
+msgid "{} found no path. Robot cannot move."
+msgstr ""
+
+msgid "Robot reached destination. Clear destination to continue."
+msgstr ""
+
+msgid "🖱️ Click on map to place"
+msgstr ""
+
+msgid "❌ Clear Destination"
+msgstr ""
+
+msgid "Initial belief is all free cells. Press Move."
+msgstr ""
+
+msgid "Editor: click to toggle obstacle"
+msgstr ""
+
+msgid "Robot Localization Simulator with multiple movement algorithms"
+msgstr ""
+
+msgid "⏸ Stop Cycle"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr ""
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr ""
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr ""
+
+msgid "Course: Artificial Intelligence\n"
+msgstr ""
+
+msgid "This application simulates robot localization using predict-update cycle.\n"
+msgstr ""
+
+msgid "Multiple pathfinding algorithms are available to navigate the robot.\n"
+msgstr ""
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Cannot start Auto Play; robot at destination."
+msgstr ""
+
+msgid "Made with "
+msgstr ""
+
+msgid " by Alireza Ghavami"
+msgstr ""
+
+msgid "Please restart application for full effect."
+msgstr ""
+
+msgid "Click on a free cell to set destination"
+msgstr ""
+
+msgid "Robot randomly placed at destination. Clear destination to move."
+msgstr ""

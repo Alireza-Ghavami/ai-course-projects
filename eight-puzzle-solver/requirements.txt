@@ -1,0 +1,2 @@
+# No external dependencies required.
+# All imports (tkinter, random, heapq, os, gettext, typing) are part of the standard library.

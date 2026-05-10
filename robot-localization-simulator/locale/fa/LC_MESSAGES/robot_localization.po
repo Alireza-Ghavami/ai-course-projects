@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: robot_localization 1.0\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: Alireza Ghavami\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Robot Localization + All Algorithms"
+msgstr "مکانیابی ربات + همهٔ الگوریتم‌ها"
+
+msgid "Map:"
+msgstr ":نقشه"
+
+msgid "Empty Room"
+msgstr "اتاق خالی"
+
+msgid "Classic Corridor"
+msgstr "راهروی کلاسیک"
+
+msgid "Office Layout"
+msgstr "چیدمان اداری"
+
+msgid "Simple Maze"
+msgstr "هزارتو ساده"
+
+msgid "Divided Room"
+msgstr "اتاق تقسیم‌شده"
+
+msgid "C-shaped Maze"
+msgstr "هزارتو C-شکل"
+
+msgid "6x18 Corridor Map"
+msgstr "نقشه ۶×۱۸"
+
+msgid "Custom (edit)"
+msgstr "سفارشی (ویرایش)"
+
+msgid "✎ Edit Map"
+msgstr "✎ ویرایش نقشه"
+
+msgid "1) Move"
+msgstr "۱) حرکت"
+
+msgid "2) Predict"
+msgstr "۲) پیش‌بینی"
+
+msgid "3) Update"
+msgstr "۳) به‌روزرسانی"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "▶ Auto Cycle"
+msgstr "▶ چرخهٔ خودکار"
+
+msgid "📍 Set Destination"
+msgstr "📍 تعیین مقصد"
+
+msgid "Algorithm:"
+msgstr ":الگوریتم"
+
+msgid "Random"
+msgstr "تصادفی"
+
+msgid "Biased Random"
+msgstr "تصادفی سوگیرانه"
+
+msgid "Greedy"
+msgstr "حریصانه"
+
+msgid "Simulated Annealing"
+msgstr "تبرید شبیه‌سازی شده"
+
+msgid "Local Beam"
+msgstr "پرتو محلی"
+
+msgid "BFS"
+msgstr "BFS"
+
+msgid "DFS"
+msgstr "DFS"
+
+msgid "IDDFS"
+msgstr "IDDFS"
+
+msgid "UCS"
+msgstr "UCS"
+
+msgid "A*"
+msgstr "A*"
+
+msgid "Genetic Algorithm"
+msgstr "الگوریتم ژنتیک"
+
+msgid "Speed (ms):"
+msgstr ":سرعت (میلی‌ثانیه)"
+
+msgid "GA Pop:"
+msgstr ":جمعیت GA"
+
+msgid "Mut Rate:"
+msgstr ":نرخ جهش"
+
+msgid "Max Gen:"
+msgstr ":حداکثر نسل"
+
+msgid "Rows:"
+msgstr ":ردیف‌ها"
+
+msgid "Cols:"
+msgstr ":ستون‌ها"
+
+msgid "Resize Grid"
+msgstr "تغییر اندازه شبکه"
+
+msgid "Clear All"
+msgstr "پاک کردن همه"
+
+msgid "✓ Use This Map"
+msgstr "✓ استفاده از این نقشه"
+
+msgid "Matrix:"
+msgstr ":ماتریس"
+
+msgid "No grid"
+msgstr "بدون شبکه"
+
+msgid "b⁰ = all free cells"
+msgstr "b⁰ = همهٔ سلول‌های آزاد"
+
+msgid "Ready. Initial belief is all free cells."
+msgstr ".آماده. باور اولیه همهٔ سلول‌های آزاد"
+
+msgid "After move: ready for PREDICT"
+msgstr "بعد از حرکت: آماده برای پیش‌بینی"
+
+msgid "Move done. Now press PREDICT to predict belief."
+msgstr ".حرکت انجام شد. حالا پیش‌بینی را بزنید"
+
+msgid "bₐ¹ = PREDICT(b⁰, Move) (red circles)"
+msgstr "bₐ¹ = پیش‌بینی(b⁰, حرکت) (دایره‌های قرمز)"
+
+msgid "Belief after prediction. Now press Update."
+msgstr ".باور بعد از پیش‌بینی. حالا به‌روزرسانی را بزنید"
+
+msgid "bₐ² = PREDICT(b¹, Move)"
+msgstr "bₐ² = پیش‌بینی(b¹, حرکت)"
+
+msgid "Prediction done. Press Update."
+msgstr ".پیش‌بینی انجام شد. به‌روزرسانی را بزنید"
+
+msgid "b¹ = UPDATE(bₐ¹, {})"
+msgstr "b¹ = به‌روزرسانی(bₐ¹, {})"
+
+msgid "b² = UPDATE(bₐ², {})"
+msgstr "b² = به‌روزرسانی(bₐ², {})"
+
+msgid "New belief after sensor: {}"
+msgstr ":باور جدید بعد از حسگر {}"
+
+msgid "b = all free cells (empty belief reset)"
+msgstr "b = همهٔ سلول‌های آزاد (بازنشانی باور خالی)"
+
+msgid "Destination reached!"
+msgstr "مقصد رسید!"
+
+msgid "🏁 Destination reached! 🏁"
+msgstr "🏁 به مقصد رسیدید! 🏁"
+
+msgid "Robot already at destination. Clear destination to move."
+msgstr ".ربات همین‌جا در مقصد است. مقصد را پاک کنید تا حرکت کنید"
+
+msgid "Destination cleared. You can move."
+msgstr ".مقصد پاک شد. می‌توانید حرکت کنید"
+
+msgid "Destination already reached!"
+msgstr "مقصد قبلاً رسیده شده!"
+
+msgid "Robot is at destination. Clear destination to move."
+msgstr ".ربات در مقصد است. برای حرکت مقصد را پاک کنید"
+
+msgid "No path to destination!"
+msgstr "مسیری به مقصد یافت نشد!"
+
+msgid "{} found no path. Robot cannot move."
+msgstr ".{} هیچ مسیری پیدا نکرد. ربات نمی‌تواند حرکت کند"
+
+msgid "Robot reached destination. Clear destination to continue."
+msgstr ".ربات به مقصد رسید. مقصد را پاک کنید تا ادامه دهید"
+
+msgid "🖱️ Click on map to place"
+msgstr "🖱️ برای انتخاب روی نقشه کلیک کنید"
+
+msgid "❌ Clear Destination"
+msgstr "❌ پاک کردن مقصد"
+
+msgid "Initial belief is all free cells. Press Move."
+msgstr ".باور اولیه همهٔ سلول‌های آزاد. حرکت را بزنید"
+
+msgid "Editor: click to toggle obstacle"
+msgstr ":ویرایشگر کلیک برای تغییر وضعیت مانع"
+
+msgid "Robot Localization Simulator with multiple movement algorithms"
+msgstr "شبیه‌ساز مکانیابی ربات با الگوریتم‌های حرکتی چندگانه"
+
+msgid "⏸ Stop Cycle"
+msgstr "⏸ توقف چرخه"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr "توسعه‌دهنده: علیرضا قوامی\n"
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr "دانشگاه: دانشکده ملی مهارت شمسی‌پور\n"
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr "استاد راهنما: جناب سیدروح‌الله میرحسینی\n"
+
+msgid "Course: Artificial Intelligence\n"
+msgstr "درس: هوش مصنوعی\n"
+
+msgid "This application simulates robot localization using predict-update cycle.\n"
+msgstr ".این برنامه مکانیابی ربات را با چرخهٔ پیش‌بینی-به‌روزرسانی شبیه‌سازی می‌کند\n"
+
+msgid "Multiple pathfinding algorithms are available to navigate the robot.\n"
+msgstr ".الگوریتم‌های مسیریابی متعددی برای هدایت ربات در دسترس هستند\n"
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ".برای پروژه‌های بیشتر، به مخزن گیت‌هاب مراجعه کنید"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Cannot start Auto Play; robot at destination."
+msgstr ".نمی‌توان پخش خودکار را شروع کرد؛ ربات در مقصد است"
+
+msgid "Made with "
+msgstr "ساخته‌شده با "
+
+msgid " by Alireza Ghavami"
+msgstr " توسط علیرضا قوامی"
+
+msgid "Please restart application for full effect."
+msgstr ".لطفاً برای اعمال کامل برنامه را دوباره راه‌اندازی کنید"
+
+msgid "Click on a free cell to set destination"
+msgstr "برای تنظیم مقصد روی یک سلول آزاد کلیک کنید"
+
+msgid "Robot randomly placed at destination. Clear destination to move."
+msgstr ".ربات به‌طور تصادفی در مقصد قرار گرفت. مقصد را پاک کنید تا حرکت کنید"

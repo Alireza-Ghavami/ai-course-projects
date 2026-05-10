@@ -1,0 +1,310 @@
+# Persian translations for nqueens
+msgid ""
+msgstr ""
+"Project-Id-Version: nqueens 1.0\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "N-Queens Solver With Multiple Algorithms - Ghavami"
+msgstr ".حل‌کنندهٔ n-وزیر با الگوریتم‌های چندگانه"
+
+msgid "DFS (Depth-First Search): Uses a stack to explore board states. Returns the FIRST valid solution found. Deterministic."
+msgstr ".DFS (جستجوی عمقی): با پشته فضای حالت را کاوش می‌کند. اولین راه‌حل معتبر را برمی‌گرداند. قطعی"
+
+msgid "Backtracking (Exhaustive): Systematically tries all placements, backtracks on conflicts. Finds ALL solutions. Deterministic."
+msgstr ".بازگشت به عقب (کامل): به‌طور سیستماتیک همهٔ حالت‌ها را می‌سازد، با برخورد بازمی‌گردد. همهٔ راه‌حل‌ها را می‌یابد. قطعی"
+
+msgid "BFS (Breadth-First Search): Explores board states level by level. Finds the shallowest solution. Deterministic."
+msgstr ".BFS (جستجوی سطحی): سطربه‌سطح صفحه را کاوش می‌کند. سطحی‌ترین راه‌حل را می‌یابد. قطعی"
+
+msgid "IDDFS (Iterative Deepening DFS): Depth-limited DFS with increasing limits. Memory-efficient and complete. Deterministic."
+msgstr ".IDDFS (جستجوی عمقی تکراری): DFS محدود به عمق با افزایش تدریجی حد. حافظه‌کارا و کامل. قطعی"
+
+msgid "UCS (Uniform Cost Search): Priority queue with uniform cost. Equivalent to BFS in this setting. Deterministic."
+msgstr ".UCS (جستجوی هزینهٔ یکنواخت): صف اولویت با هزینهٔ یکسان. در اینجا معادل BFS است. قطعی"
+
+msgid "A* Search: Uses heuristic (remaining rows). f = g + h. Deterministic."
+msgstr ".A* (جستجوی آ-استار): با اکتشاف (سطرهای باقی‌مانده). f = g + h. قطعی"
+
+msgid "Hill Climbing: Random restart + steepest-ascent on swap neighbourhood. Stochastic (success rate varies)."
+msgstr ".صعود تپه‌ای: بازآغازی تصادفی + بیشترین صعود در همسایگی جابه‌جایی. تصادفی (نرخ موفقیت متغیر)"
+
+msgid "Simulated Annealing: Permits worse moves probabilistically, cooling over time. Stochastic."
+msgstr ".تبرید شبیه‌سازی شده: با احتمال حرکت‌های بدتر را می‌پذیرد و به‌تدریج سرد می‌شود. تصادفی"
+
+msgid "Local Beam Search: Maintains k best states, expands all swaps, keeps best k. Stochastic."
+msgstr ".جستجوی پرتو محلی: k حالت برتر را نگه می‌دارد، همهٔ جابه‌جایی‌ها را گسترش می‌دهد، k بهترین را نگه می‌دارد. تصادفی"
+
+msgid "Genetic Algorithm: Population-based, uses PMX crossover and swap mutation. Stochastic."
+msgstr ".الگوریتم ژنتیک: مبتنی بر جمعیت، از تقاطع PMX و جهش جابه‌جایی استفاده می‌کند. تصادفی"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Board size (N)"
+msgstr ":اندازهٔ صفحه (N)"
+
+msgid "Ready"
+msgstr "آماده"
+
+msgid "Backtracking"
+msgstr "بازگشت به عقب"
+
+msgid "Hill Climbing"
+msgstr "صعود تپه‌ای"
+
+msgid "Simulated Annealing"
+msgstr "تبرید شبیه‌سازی شده"
+
+msgid "Local Beam Search"
+msgstr "جستجوی پرتو محلی"
+
+msgid "Genetic Algorithm"
+msgstr "الگوریتم ژنتیک"
+
+msgid "Beam width"
+msgstr ":پهنای پرتو"
+
+msgid "Single trials"
+msgstr ":تکرارهای تکی"
+
+msgid "All trials"
+msgstr ":تکرارهای همه"
+
+msgid "GA Pop"
+msgstr ":جمعیت GA"
+
+msgid "Mut Rate"
+msgstr ":نرخ جهش"
+
+msgid "Max Gen"
+msgstr ":حداکثر نسل"
+
+msgid "Unique only"
+msgstr "فقط یکتا"
+
+msgid "Distinct queen colors"
+msgstr "رنگ‌های متمایز وزیرها"
+
+msgid "Find all solutions"
+msgstr "یافتن همهٔ راه‌حل‌ها"
+
+msgid "Unique 0"
+msgstr ":یکتا 0"
+
+msgid "Solutions 0"
+msgstr ":راه‌حل‌ها 0"
+
+msgid "Unique {}"
+msgstr ":یکتا {}"
+
+msgid "Solutions {}"
+msgstr ":راه‌حل‌ها {}"
+
+msgid "All solutions {}"
+msgstr ":همهٔ راه‌حل‌ها {}"
+
+msgid "Unique solutions {}"
+msgstr ":راه‌حل‌های یکتا {}"
+
+msgid "Solutions found {}"
+msgstr ":راه‌حل‌های پیدا شده {}"
+
+msgid "No solutions found"
+msgstr "هیچ راه‌حلی یافت نشد"
+
+msgid "Solution found 1"
+msgstr ":راه‌حل پیدا شده 1"
+
+msgid "Unique 1"
+msgstr ":یکتا 1"
+
+msgid "Algorithm"
+msgstr ":الگوریتم"
+
+msgid "Time"
+msgstr ":زمان"
+
+msgid "Error rate"
+msgstr ":نرخ خطا"
+
+msgid "Explanation"
+msgstr ":توضیح"
+
+msgid "Recommended N ≤ 12 (laptop). Max N=14. Computing may take time."
+msgstr "توصیه: N ≤ ۱۲ (لپ‌تاپ). حداکثر N=۱۴. محاسبه ممکن است زمان‌بر باشد."
+
+msgid "Next ▶"
+msgstr "بعدی ▶"
+
+msgid "Solution {} / {}"
+msgstr "راه‌حل {} از {}"
+
+msgid "◀ Previous"
+msgstr "◀ قبلی"
+
+msgid "▶ Auto Play"
+msgstr "▶ پخش خودکار"
+
+msgid "Speed (ms)"
+msgstr ":سرعت (میلی‌ثانیه)"
+
+msgid "Made with "
+msgstr "ساخته‌شده با "
+
+msgid " by Alireza Ghavami"
+msgstr " توسط علیرضا قوامی"
+
+msgid "🔍 Zoom"
+msgstr "🔍 بزرگنمایی"
+
+msgid "Click to zoom out"
+msgstr "برای کوچک‌نمایی کلیک کنید"
+
+msgid "Click to zoom in"
+msgstr "برای بزرگنمایی کلیک کنید"
+
+msgid "⏸ Stop Auto"
+msgstr "⏸ توقف خودکار"
+
+msgid "Calculating with {} for N={}..."
+msgstr "...در حال محاسبه با {} برای N={}"
+
+msgid "Invalid Input"
+msgstr "ورودی نامعتبر"
+
+msgid "Please enter a valid integer for N."
+msgstr ".لطفاً یک عدد صحیح معتبر برای N وارد کنید"
+
+msgid "No Solutions"
+msgstr "بدون راه‌حل"
+
+msgid "No solutions exist for N={}. Please enter N ≥ 4."
+msgstr ".برای N={} راه‌حلی وجود ندارد. لطفاً N ≥ ۴ وارد کنید"
+
+msgid "Large N"
+msgstr "N بزرگ"
+
+msgid "N > 14 may freeze the application or take too long."
+msgstr ".N > ۱۴ ممکن است برنامه را قفل کند یا زمان زیادی ببرد"
+
+msgid "0% (deterministic)"
+msgstr "۰٪ (قطعی)"
+
+msgid "{} found all solutions in {:.2f}s."
+msgstr ".{} همهٔ راه‌حل‌ها را در {:.2f} ثانیه پیدا کرد"
+
+msgid "Backtracking finished in {:.2f}s."
+msgstr ".بازگشت به عقب در {:.2f} ثانیه به پایان رسید"
+
+msgid "{}: {} unique solutions in {}/{} successes."
+msgstr ".{}: {} راه‌حل یکتا در {}/{} موفقیت"
+
+msgid "{}: no solutions found in {} trials."
+msgstr ".{}: هیچ راه‌حلی در {} تکرار پیدا نشد"
+
+msgid "100% failed"
+msgstr "۱۰۰٪ شکست"
+
+msgid "No Solution"
+msgstr "بدون راه‌حل"
+
+msgid "{} could not find any solution after {} trials for N={}."
+msgstr ".{} پس از {} تکرار هیچ راه‌حلی برای N={} پیدا نکرد"
+
+msgid "{} found a solution in {:.2f}s."
+msgstr ".{} یک راه‌حل در {:.2f} ثانیه پیدا کرد"
+
+msgid "{} did not find a solution in {:.2f}s."
+msgstr ".{} هیچ راه‌حلی در {:.2f} ثانیه پیدا نکرد"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "{} did not find any solution for N={}."
+msgstr ".{} هیچ راه‌حلی برای N={} پیدا نکرد"
+
+msgid "Stopping... Please wait."
+msgstr ".در حال توقف... لطفاً صبر کنید"
+
+msgid "Algorithm Error"
+msgstr "خطای الگوریتم"
+
+msgid "{} failed:\n{}"
+msgstr "{} شکست خورد:\n{}"
+
+msgid "About This Application"
+msgstr "دربارهٔ این برنامه"
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr "توسعه‌دهنده: علیرضا قوامی\n"
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr "دانشگاه: دانشکده ملی مهارت شمسی پور)\n"
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr "استاد راهنما: جناب سيدروح‌الله ميرحسينی\n"
+
+msgid "Course: Artificial Intelligence\n"
+msgstr "درس: هوش مصنوعی\n"
+
+msgid "This application solves the N-Queens problem using\n"
+msgstr ".این برنامه مسئلهٔ n-وزیر را با استفاده از\n"
+
+msgid "multiple deterministic and stochastic algorithms.\n"
+msgstr "الگوریتم‌های قطعی و تصادفی چندگانه حل می‌کند\n"
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ".برای پروژه‌های بیشتر، به مخزن گیت‌هاب مراجعه کنید"
+
+msgid "Open GitHub Repository"
+msgstr "باز کردن مخزن گیت‌هاب"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "License:"
+msgstr ":مجوز"
+
+msgid "DFS"
+msgstr "جستجوی عمقی"
+
+msgid "BFS"
+msgstr "جستجوی سطحی"
+
+msgid "IDDFS"
+msgstr "جستجوی عمقی تکراری"
+
+msgid "UCS"
+msgstr "جستجوی هزینه یکنواخت"
+
+msgid "A*"
+msgstr "A*"
+
+msgid "First solutions may differ between algorithms.\nDFS (stack), BFS, UCS, A* often yield different orders.\nBacktracking/IDDFS can also differ from the others.\nStochastic algorithms (Hill, SA, Beam, GA) are non‑deterministic."
+msgstr ".راه‌حل‌های اول ممکن است بین الگوریتم‌ها متفاوت باشند\nDFS (پشته)، BFS، UCS، A* اغلب ترتیب‌های مختلفی دارند\nبازگشت به عقب/IDDFS نیز می‌توانند با بقیه متفاوت باشند\nالگوریتم‌های تصادفی (صعود تپه‌ای، تبرید، پرتو محلی، ژنتیک) غیرقطعی هستند"
+
+msgid "Solutions ..."
+msgstr "...راه‌حل‌ها"
+
+msgid "Unique ..."
+msgstr "...یکتا"
+
+msgid "Solutions --"
+msgstr "--راه‌حل‌ها"
+
+msgid "Unique --"
+msgstr "--یکتا"
+
+msgid "No solutions to display"
+msgstr "راه‌حلی برای نمایش وجود ندارد"

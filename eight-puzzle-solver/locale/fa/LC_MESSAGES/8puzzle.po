@@ -1,0 +1,151 @@
+# Persian translations for 8-puzzle solver
+msgid ""
+msgstr ""
+"Project-Id-Version: 8puzzle 1.0\n"
+"POT-Creation-Date: 2026-05-08 00:00+0000\n"
+"PO-Revision-Date: 2026-05-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "8-Puzzle Solver & Game - Ghavami"
+msgstr ".حل‌کننده و بازی ۸-پازل - قوامی"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "New Random"
+msgstr "تصادفی جدید"
+
+msgid "Custom..."
+msgstr "...سفارشی"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Solve (AI)"
+msgstr "(AI) حل"
+
+msgid "⏹ Stop AI"
+msgstr "⏹ AI توقف"
+
+msgid "Congratulations!"
+msgstr "!تبریک"
+
+msgid "You solved the puzzle!\nTotal moves: {}\n(You: {}, AI: {})"
+msgstr "!پازل را حل کردید\nکل حرکات: {}\n(شما: {}، AI: {})"
+
+msgid "Solved! 🎉"
+msgstr "!🎉 حل شد"
+
+msgid "New random puzzle. Good luck!"
+msgstr ".پازل تصادفی جدید. موفق باشید"
+
+msgid "Custom puzzle loaded."
+msgstr ".پازل سفارشی بارگذاری شد"
+
+msgid "Puzzle reset."
+msgstr ".پازل بازنشانی شد"
+
+msgid "Solving with A* ..."
+msgstr "...در حال حل با A*"
+
+msgid "Already solved."
+msgstr ".قبلاً حل شده است"
+
+msgid "Solution found! ({} moves) Animating..."
+msgstr "!(پویانمایی {} حرکت) ...راه‌حل پیدا شد"
+
+msgid "AI solved it! ✓"
+msgstr "✓ !حل کرد AI"
+
+msgid "AI stopped. Puzzle restored."
+msgstr ".متوقف شد AI .پازل به حالت قبل برگردانده شد"
+
+msgid "Custom Puzzle"
+msgstr "پازل سفارشی"
+
+msgid "Enter 9 digits (0 = blank) e.g., 123456780:\n(Use 0-8, each exactly once)"
+msgstr "۹رقم وارد کنید (۰ = خانهٔ خالی)\nمثال: 123456780\n(هر رقم ۰ تا ۸ دقیقاً یک‌بار)"
+
+msgid "OK"
+msgstr "تأیید"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Invalid Input"
+msgstr "ورودی نامعتبر"
+
+msgid "Please enter exactly 9 digits (0-8)."
+msgstr ".لطفاً دقیقاً ۹ رقم (۸-۰) وارد کنید"
+
+msgid "Invalid Puzzle"
+msgstr "پازل نامعتبر"
+
+msgid "Each digit 0-8 must appear exactly once."
+msgstr ".هر رقم ۸-۰ باید دقیقاً یک‌بار ظاهر شود"
+
+msgid "Unsolvable"
+msgstr "غیرقابل حل"
+
+msgid "This puzzle configuration is not solvable.\nTry a different one."
+msgstr ".این چینش پازل قابل حل نیست\n.چینش دیگری را امتحان کنید"
+
+msgid "Current puzzle is unsolvable!"
+msgstr "!پازل فعلی قابل حل نیست"
+
+msgid "Already Solved"
+msgstr "قبلاً حل شده"
+
+msgid "Puzzle is already in goal state."
+msgstr ".پازل در وضعیت هدف قرار دارد"
+
+msgid "Made with "
+msgstr "ساخته‌شده با "
+
+msgid " by Alireza Ghavami"
+msgstr " توسط علیرضا قوامی"
+
+msgid "About This Application"
+msgstr "دربارهٔ این برنامه"
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr "توسعه‌دهنده: علیرضا قوامی\n"
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr "دانشگاه: دانشکده ملی مهارت شمسی‌پور\n"
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr "استاد راهنما: جناب سیدروح‌الله میرحسینی\n"
+
+msgid "Course: Artificial Intelligence\n"
+msgstr "درس: هوش مصنوعی\n"
+
+msgid "This application solves the 8-Puzzle game\n"
+msgstr ".این برنامه بازی ۸-پازل را حل می‌کند\n"
+
+msgid "using the A* algorithm with Manhattan heuristic.\n"
+msgstr ".با استفاده از الگوریتم A* و اکتشاف منهتن\n"
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ".برای پروژه‌های بیشتر، به مخزن گیت‌هاب مراجعه کنید"
+
+msgid "Open GitHub Repository"
+msgstr "باز کردن مخزن گیت‌هاب"
+
+msgid "License:"
+msgstr ":مجوز"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Your moves: {}"
+msgstr "{} :حرکات شما"
+
+msgid "AI moves: {}"
+msgstr "{} :AI حرکات"

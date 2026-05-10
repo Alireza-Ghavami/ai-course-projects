@@ -1,0 +1,214 @@
+# Persian translations for graphsearch
+msgid ""
+msgstr ""
+"Project-Id-Version: graphsearch 1.0\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: Alireza Ghavami\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Graph Search Algorithms (with Metaheuristics) - Ghavami"
+msgstr "الگوریتم‌های جستجوی گراف (همراه با فراابتکاری) - قوامی"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Result:"
+msgstr ":نتیجه"
+
+msgid "Edges (u v weight)"
+msgstr "یال‌ها (u v وزن)"
+
+msgid "Heuristics (node value) [optional]"
+msgstr "ابتکارها (مقدار گره) [اختیاری]"
+
+msgid "Start:"
+msgstr ":شروع"
+
+msgid "Goal:"
+msgstr ":هدف"
+
+msgid "SAP 1:"
+msgstr ":SAP 1"
+
+msgid "SAP 2:"
+msgstr ":SAP 2"
+
+msgid "Load & Draw"
+msgstr "بارگذاری و ترسیم"
+
+msgid "Clear Heuristics"
+msgstr "پاک‌کردن ابتکارها"
+
+msgid "Beam k:"
+msgstr ":پهنای پرتو"
+
+msgid "GA Pop:"
+msgstr ":جمعیت GA"
+
+msgid "GA Gen:"
+msgstr ":نسل GA"
+
+msgid "Made with "
+msgstr "ساخته‌شده با "
+
+msgid " By Alireza Ghavami"
+msgstr " توسط علیرضا قوامی"
+
+msgid "DFS: Stack-based, LIFO. Explores deep first.\nPath may not be shortest."
+msgstr ".DFS: مبتنی بر پشته، LIFO. ابتدا عمق را می‌پیماید.\nمسیر ممکن است کوتاه‌ترین نباشد"
+
+msgid "BFS: Queue-based, FIFO. Guarantees shortest path (unweighted)."
+msgstr ".BFS: مبتنی بر صف، FIFO. کوتاه‌ترین مسیر را تضمین می‌کند (بدون وزن)"
+
+msgid "ID (Iterative Deepening): Depth-limited DFS; increases depth until goal found.\nMemory-efficient and complete."
+msgstr ".ID (عمیق‌شونده تکراری): DFS با محدودیت عمق؛ عمق را افزایش می‌دهد تا هدف یافت شود.\nحافظه‌کارا و کامل"
+
+msgid "UCS: Priority queue by path cost g(n). Expands least cumulative cost.\nOptimal for any non‑negative edge weights."
+msgstr ".UCS: صف اولویت بر اساس هزینه مسیر g(n). کمترین هزینه تجمعی را گسترش می‌دهد.\nبهینه برای هر وزن یال غیرمنفی"
+
+msgid "A*: f(n) = g(n) + h(n). Expands node with lowest estimated total cost.\nOptimal if h(n) is admissible & consistent."
+msgstr ".A*: f(n) = g(n) + h(n). گره‌ای با کمترین هزینه کل تخمینی را گسترش می‌دهد.\nبهینه اگر h(n) مجاز و سازگار باشد"
+
+msgid "SAP (Shortest Ancestral Path): Finds LCA via bidirectional BFS;\npath cost = sum of edge weights between two nodes."
+msgstr ".SAP (کوتاه‌ترین مسیر اجدادی): نزدیک‌ترین جد مشترک را با BFS دوطرفه می‌یابد؛\nهزینه مسیر = مجموع وزن یال‌های بین دو گره"
+
+msgid "Hill Climbing: Random restart + steepest-ascent on path shortening.\nStochastic, may get stuck in local optima."
+msgstr ".صعود تپه‌ای: بازآغازی تصادفی + صعود تند در کوتاه‌سازی مسیر.\nتصادفی، ممکن است در بهینه محلی گیر کند"
+
+msgid "Simulated Annealing: Probabilistically accepts worse moves, cooling schedule.\nStochastic, can escape local optima."
+msgstr ".تبرید شبیه‌سازی‌شده: حرکت‌های بدتر را احتمالاتی می‌پذیرد، برنامه سردسازی.\nتصادفی، می‌تواند از بهینه محلی فرار کند"
+
+msgid "Beam Search: Keeps k best partial paths at each step.\nGreedy, not guaranteed optimal."
+msgstr ".جستجوی پرتو: در هر گام k مسیر جزئی برتر را نگه می‌دارد.\nحریصانه، بهینگی تضمین نمی‌شود"
+
+msgid "Genetic Algorithm: Population of paths, crossover & mutation.\nStochastic, explores solution space."
+msgstr ".الگوریتم ژنتیک: جمعیتی از مسیرها، تقاطع و جهش.\nتصادفی، فضای جواب را کاوش می‌کند"
+
+msgid "Warning"
+msgstr "هشدار"
+
+msgid "Graph is not fully connected."
+msgstr ".گراف کاملاً همبند نیست"
+
+msgid "Note"
+msgstr "نکته"
+
+msgid "The graph contains cycles (not a strict tree).\nDrawing may have overlapping edges, but algorithms will work."
+msgstr ".گراف شامل چرخه است (درخت کامل نیست).\nترسیم ممکن است یال‌های هم‌پوشان داشته باشد، اما الگوریتم‌ها کار می‌کنند"
+
+msgid "Graph loaded. Heuristics: "
+msgstr ".گراف بارگذاری شد. ابتکارها: "
+
+msgid "Graph loaded."
+msgstr ".گراف بارگذاری شد"
+
+msgid "Info"
+msgstr "اطلاعات"
+
+msgid "No graph loaded yet. Please load a graph first."
+msgstr ".هنوز گرافی بارگذاری نشده. لطفاً ابتدا یک گراف بارگذاری کنید"
+
+msgid "Heuristics cleared."
+msgstr ".ابتکارها پاک شدند"
+
+msgid "Please load a graph first."
+msgstr ".لطفاً ابتدا یک گراف بارگذاری کنید"
+
+msgid "Enter start and goal nodes."
+msgstr ".گره‌های شروع و هدف را وارد کنید"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Start or goal node not in graph."
+msgstr ".گره شروع یا هدف در گراف وجود ندارد"
+
+msgid "No path found."
+msgstr ".مسیری پیدا نشد"
+
+msgid "DFS Path: {}"
+msgstr ":DFS مسیر: {}"
+
+msgid "BFS Path: {}"
+msgstr ":BFS مسیر: {}"
+
+msgid "ID Path: {}"
+msgstr ":ID مسیر: {}"
+
+msgid "No path found (or depth limit reached)."
+msgstr ".مسیری پیدا نشد (یا حد عمق رسیده است)"
+
+msgid "UCS Path: {}\nTotal cost: {}"
+msgstr ":UCS مسیر: {}\n:هزینه کل: {}"
+
+msgid "Heuristic Missing"
+msgstr "ابتکار موجود نیست"
+
+msgid "No heuristic values provided. A* will behave like UCS (h=0)."
+msgstr ".مقدار ابتکاری ارائه نشده. A* مانند UCS عمل خواهد کرد (h=0)"
+
+msgid "A* Path: {}\nTotal cost: {}"
+msgstr "A* مسیر: {}\n:هزینه کل: {}"
+
+msgid "Hill Climbing Path: {}\nCost: {}"
+msgstr ":صعود تپه‌ای مسیر: {}\n:هزینه: {}"
+
+msgid "Simulated Annealing Path: {}\nCost: {}"
+msgstr ":تبرید شبیه‌سازی‌شده مسیر: {}\n:هزینه: {}"
+
+msgid "Beam Search (k={}) Path: {}\nCost: {}"
+msgstr "Beam (k={}) مسیر: {}\n:هزینه: {}"
+
+msgid "Genetic Algorithm Path: {}\nCost: {}"
+msgstr ":الگوریتم ژنتیک مسیر: {}\n:هزینه: {}"
+
+msgid "Unknown algorithm."
+msgstr ".الگوریتم ناشناخته"
+
+msgid "SAP Path: {}\nTotal cost: {}"
+msgstr "SAP مسیر: {}\n:هزینه کل: {}"
+
+msgid "One or both nodes not in graph."
+msgstr ".یک یا هر دو گره در گراف نیستند"
+
+msgid "Enter two nodes for SAP."
+msgstr ".برای SAP دو گره وارد کنید"
+
+msgid "About This Application"
+msgstr "دربارهٔ این برنامه"
+
+msgid "Developer: Alireza Ghavami\n"
+msgstr ":توسعه‌دهنده: علیرضا قوامی\n"
+
+msgid "University: Shamsipour National Skills College\n"
+msgstr ":دانشگاه: دانشکده ملی مهارت شمسی پور\n"
+
+msgid "Supervisor: Mr. Seyed Ruhollah Mirhoseini\n"
+msgstr ":استاد راهنما: جناب سید روح‌الله میرحسینی\n"
+
+msgid "Course: Artificial Intelligence\n"
+msgstr ":درس: هوش مصنوعی\n"
+
+msgid "This application solves graph path finding problems using\n"
+msgstr "این برنامه مسائل مسیریابی در گراف را با استفاده از\n"
+
+msgid "multiple deterministic and stochastic algorithms.\n"
+msgstr ".الگوریتم‌های قطعی و تصادفی چندگانه حل می‌کند\n"
+
+msgid "For more projects, visit the GitHub repository."
+msgstr ".برای پروژه‌های بیشتر، به مخزن گیت‌هاب مراجعه کنید"
+
+msgid "Open GitHub Repository"
+msgstr "باز کردن مخزن گیت‌هاب"
+
+msgid "License:"
+msgstr ":مجوز"
+
+msgid "Close"
+msgstr "بستن"
